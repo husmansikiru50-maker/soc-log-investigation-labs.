@@ -1,0 +1,18 @@
+# Operating system/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary and archive files
+*.tmp
+*.bak
+*.zip
+*.7z
+
+# Sensitive/local environment files
+.env
+.env.*
+*.pem
+*.key
+secrets/
